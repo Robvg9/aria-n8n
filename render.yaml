@@ -40,7 +40,7 @@ services:
       - key: N8N_WEBHOOK_URL
         value: "https://n8n-service-rl66.onrender.com/"
       - key: NODE_OPTIONS
-        value: "--max-old-space-size=384"
+        value: "--max-old-space-size=300"
       - key: N8N_RUNNERS_ENABLED
         value: "false"
       - key: N8N_UNVERIFIED_PACKAGES_ENABLED
