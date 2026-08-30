@@ -31,12 +31,22 @@ services:
           property: user
       - key: PORT
         value: "5678"
+      - key: N8N_PORT
+        value: "5678"
       - key: N8N_HOST
         value: "0.0.0.0"
       - key: N8N_PROTOCOL
         value: "https"
-      - key: WEBHOOK_URL
+      - key: N8N_WEBHOOK_URL
         value: "https://n8n-service-rl66.onrender.com/"
+      - key: NODE_OPTIONS
+        value: "--max-old-space-size=384"
+      - key: N8N_RUNNERS_ENABLED
+        value: "false"
+      - key: N8N_UNVERIFIED_PACKAGES_ENABLED
+        value: "true"
+      - key: N8N_RUNNERS_TASK_TIMEOUT
+        value: "300"
 
 databases:
   - name: n8n-db
